@@ -1,0 +1,5 @@
+pipeline_logs.jsonl
+alerts.jsonl
+__pycache__/
+*.pyc
+.env
